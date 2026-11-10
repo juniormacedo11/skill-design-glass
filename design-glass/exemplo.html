@@ -21,6 +21,7 @@
   </style>
 </head>
 <body>
+  <a class="gl-pular" href="#conteudo">Pular para o conteúdo</a>
   <!-- ícones (traço, 24×24) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
@@ -34,6 +35,12 @@
       <symbol id="i-ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></symbol>
       <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
       <symbol id="i-relogio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.6a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></symbol>
+      <symbol id="i-lanterna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8v4l-2 4v11a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V10L8 6z"/><path d="M12 13v2"/></symbol>
+      <symbol id="i-lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+      <symbol id="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+      <symbol id="i-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-som" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
       <symbol id="i-engrenagem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
     </defs>
   </svg>
@@ -48,7 +55,7 @@
       <button type="button" class="gl-rail-fim" id="tema" aria-label="Trocar tema claro/escuro"><svg><use href="#i-engrenagem"/></svg></button>
     </nav>
 
-    <main class="gl-main">
+    <main class="gl-main" id="conteudo">
       <header class="gl-cab">
         <div>
           <h1 class="gl-titulo"><svg aria-hidden="true"><use href="#i-sofa"/></svg>Sala de estar</h1>
@@ -96,13 +103,37 @@
         <div class="gl-tiles">
           <div class="gl-tile"><p class="gl-tile-rot"><svg><use href="#i-termo"/></svg>Temperatura</p><p class="gl-tile-val">23,4<small>°C</small></p></div>
           <div class="gl-tile"><p class="gl-tile-rot"><svg><use href="#i-gota"/></svg>Umidade</p><p class="gl-tile-val">58<small>%</small></p></div>
-          <button type="button" class="gl-tile"><span class="gl-tile-rot"><svg><use href="#i-luz"/></svg>Luzes</span><span class="gl-tile-val">3 acesas</span></button>
-          <div class="gl-tile"><p class="gl-tile-rot"><svg><use href="#i-ar"/></svg>Ar-condicionado</p><p class="gl-tile-val">Desligado</p></div>
+          <button type="button" class="gl-tile"><span class="gl-tile-rot"><svg><use href="#i-luz"/></svg>Luzes</span><span class="gl-tile-val gl-texto">3 acesas</span></button>
+          <div class="gl-tile"><p class="gl-tile-rot"><svg><use href="#i-ar"/></svg>Ar-condicionado</p><p class="gl-tile-val gl-texto">Desligado</p></div>
           <div class="gl-tile"><p class="gl-tile-rot"><svg><use href="#i-raio"/></svg>Consumo agora</p><p class="gl-tile-val">412<small>W</small></p></div>
           <div class="gl-tile"><p class="gl-tile-rot"><svg><use href="#i-raio"/></svg>Hoje</p><p class="gl-tile-val">6,8<small>kWh</small></p></div>
-          <div class="gl-tile gl-tingido" style="--c: var(--gl-aviso)"><p class="gl-tile-rot"><svg><use href="#i-gota"/></svg>Filtro do ar</p><p class="gl-tile-val">Trocar</p></div>
-          <div class="gl-tile gl-tingido" style="--c: var(--gl-ok)"><p class="gl-tile-rot"><svg><use href="#i-casa"/></svg>Portas</p><p class="gl-tile-val">Fechadas</p></div>
+          <div class="gl-tile gl-tingido" style="--c: var(--gl-aviso)"><p class="gl-tile-rot"><svg><use href="#i-gota"/></svg>Filtro do ar</p><p class="gl-tile-val gl-texto">Trocar</p></div>
+          <div class="gl-tile gl-tingido" style="--c: var(--gl-ok)"><p class="gl-tile-rot"><svg><use href="#i-casa"/></svg>Portas</p><p class="gl-tile-val gl-texto">Fechadas</p></div>
         </div>
+      </div>
+
+      <h2 class="gl-secao">Central</h2>
+      <div class="gl-grade">
+        <section class="gl-card" aria-label="Atalhos">
+          <div class="gl-card-cab"><h3 class="gl-card-tit">Atalhos</h3></div>
+          <div class="gl-acoes" style="gap: var(--gl-e3)">
+            <button type="button" class="gl-redondo" aria-pressed="true" aria-label="Wi-Fi" style="--c: 0, 113, 227"><svg aria-hidden="true"><use href="#i-wifi"/></svg></button>
+            <button type="button" class="gl-redondo" aria-pressed="true" aria-label="Luz da sala"><svg aria-hidden="true"><use href="#i-luz"/></svg></button>
+            <button type="button" class="gl-redondo" aria-pressed="false" aria-label="Lanterna"><svg aria-hidden="true"><use href="#i-lanterna"/></svg></button>
+            <button type="button" class="gl-redondo" aria-pressed="false" aria-label="Modo noite"><svg aria-hidden="true"><use href="#i-lua"/></svg></button>
+            <button type="button" class="gl-redondo" aria-pressed="false" aria-label="Silenciar avisos"><svg aria-hidden="true"><use href="#i-sino"/></svg></button>
+          </div>
+          <p class="gl-card-sub" style="margin-top: var(--gl-e3)">Os botões redondos são vidro próprio: ligados ficam brancos ou na cor do fundo.</p>
+        </section>
+        <section class="gl-card" aria-label="Níveis">
+          <div class="gl-card-cab"><h3 class="gl-card-tit">Níveis</h3><span class="gl-badge">Ao vivo</span></div>
+          <label class="gl-rotulo"><span style="display:flex;align-items:center;gap:8px"><svg aria-hidden="true" style="width:18px;height:18px"><use href="#i-sol"/></svg>Brilho da sala</span>
+            <input type="range" class="gl-faixa" min="0" max="100" value="70" style="--v: 70%">
+          </label>
+          <label class="gl-rotulo"><span style="display:flex;align-items:center;gap:8px"><svg aria-hidden="true" style="width:18px;height:18px"><use href="#i-som"/></svg>Volume</span>
+            <input type="range" class="gl-faixa" min="0" max="100" value="35" style="--v: 35%">
+          </label>
+        </section>
       </div>
 
       <h2 class="gl-secao">Controles</h2>
@@ -116,12 +147,12 @@
           </div>
           <label class="gl-linha-opcao">Luz da sala <input type="checkbox" role="switch" class="gl-switch" checked></label>
           <label class="gl-linha-opcao">Luz da varanda <input type="checkbox" role="switch" class="gl-switch"></label>
-          <div class="linha"><button class="gl-btn gl-btn-primario" type="button">Aplicar</button><button class="gl-btn" type="button">Cancelar</button></div>
+          <div class="gl-acoes"><button class="gl-btn gl-btn-primario" type="button">Aplicar</button><button class="gl-btn" type="button">Cancelar</button></div>
         </section>
 
         <section class="gl-card pilha">
           <h3 class="gl-card-tit">Agendar</h3>
-          <label class="gl-rotulo">Nome <input class="gl-campo" placeholder="Ex.: Desligar luzes"></label>
+          <label class="gl-rotulo">Nome <input class="gl-campo" placeholder="Ex.: Desligar luzes" aria-describedby="dica-nome"><span class="gl-dica" id="dica-nome">Aparece na lista de agendamentos.</span></label>
           <label class="gl-rotulo">Horário
             <select class="gl-campo"><option>22:00</option><option>23:00</option><option>00:00</option></select>
           </label>
@@ -163,6 +194,13 @@
     document.querySelectorAll('.gl-segmentado').forEach(function (g) {
       var bs = g.querySelectorAll('button');
       bs.forEach(function (b) { b.addEventListener('click', function () { bs.forEach(function (x) { x.setAttribute('aria-selected', x === b); }); }); });
+    });
+
+    document.querySelectorAll('.gl-faixa').forEach(function (f) {
+      f.addEventListener('input', function () { f.style.setProperty('--v', f.value + '%'); });
+    });
+    document.querySelectorAll('.gl-redondo').forEach(function (b) {
+      b.addEventListener('click', function () { b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')); });
     });
 
     function relogio() {

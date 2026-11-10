@@ -13,8 +13,13 @@ escuro e claro.
 design-glass/
 ├── SKILL.md       instruções da skill (estrutura, componentes, tokens, receitas e regras)
 ├── glass.css      kit pronto: tokens + componentes .gl-*
-└── exemplo.html   painel de demonstração (troca de tema e de cor de fundo)
+├── exemplo.html   painel de demonstração (troca de tema e de cor de fundo)
+└── NOTICE.md      créditos: regras de UI/UX adaptadas do ui-ux-pro-max (MIT)
 ```
+
+As escalas de resolução (375 · 768 · 1024 · 1440), espaço (grade 4/8), texto
+(12 · 14 · 16 · 18 · 24 · 32), movimento e as regras de texto dentro de caixas vêm do
+[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), adaptadas ao vidro.
 
 ## Instalar
 
